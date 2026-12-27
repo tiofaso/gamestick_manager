@@ -1,0 +1,603 @@
+# GameStick Manager: interface messages in US English.
+# Translate only the msgstr lines. Keep parts such as %(game)s exactly as they are.
+msgid ""
+msgstr ""
+"Project-Id-Version: GameStick Manager\n"
+"Language: en_US\n"
+"X-Language-Name: English (United States)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# ---- Consoles ----
+
+msgid "console.FC"
+msgstr "NES"
+
+msgid "console.SFC"
+msgstr "Super Nintendo"
+
+msgid "console.MD"
+msgstr "Genesis / Mega Drive"
+
+msgid "console.GB"
+msgstr "Game Boy"
+
+msgid "console.GBC"
+msgstr "Game Boy Color"
+
+msgid "console.GBA"
+msgstr "Game Boy Advance"
+
+msgid "console.PS"
+msgstr "PlayStation 1"
+
+msgid "console.ARCADE"
+msgstr "Arcade"
+
+msgid "console.ATARI"
+msgstr "Atari"
+
+# ---- Main window ----
+
+msgid "tab.games"
+msgstr "Games"
+
+msgid "tab.settings"
+msgstr "Settings"
+
+msgid "button.add"
+msgstr "Add games"
+
+msgid "button.remove"
+msgstr "Remove"
+
+msgid "button.change_cover"
+msgstr "Change cover"
+
+msgid "button.write"
+msgstr "Write to card"
+
+msgid "button.read"
+msgstr "Read card"
+
+msgid "button.cancel"
+msgstr "Cancel"
+
+msgid "button.continue"
+msgstr "Continue"
+
+msgid "list.all"
+msgstr "All games"
+
+msgid "list.search"
+msgstr "Search:"
+
+msgid "list.game"
+msgstr "Game"
+
+msgid "list.console"
+msgstr "System"
+
+msgid "list.size"
+msgstr "Size"
+
+msgid "list.cover"
+msgstr "Cover"
+
+msgid "list.yes"
+msgstr "yes"
+
+msgid "list.file_missing"
+msgstr "file missing"
+
+#, python-format
+msgid "list.space"
+msgid_plural "list.space"
+msgstr[0] "%(n)d game  |  %(free)s free of %(total)s GB"
+msgstr[1] "%(n)d games  |  %(free)s free of %(total)s GB"
+
+msgid "list.select"
+msgstr "Select a game"
+
+#, python-format
+msgid "list.selected"
+msgid_plural "list.selected"
+msgstr[0] "%(n)d game selected"
+msgstr[1] "%(n)d games selected"
+
+#, python-format
+msgid "list.total"
+msgstr "Total: %(size)s"
+
+msgid "list.no_cover"
+msgstr "No cover"
+
+msgid "list.unreadable_cover"
+msgstr "This cover could not be displayed"
+
+#, python-format
+msgid "list.and_more"
+msgstr "... and %(n)d more"
+
+# ---- Status bar ----
+
+msgid "status.opening"
+msgstr "Opening..."
+
+msgid "status.ready"
+msgstr "Ready"
+
+msgid "status.error"
+msgstr "Something went wrong"
+
+msgid "status.pending"
+msgstr "Some changes have not been written to the card yet"
+
+msgid "status.no_image"
+msgstr "No image yet. Insert the card into the reader and click \"Read card\"."
+
+msgid "status.opening_wsl"
+msgstr "Opening the image in WSL..."
+
+msgid "status.opening_image"
+msgstr "Opening the image..."
+
+msgid "status.creating_copy"
+msgstr "Creating the working copy"
+
+msgid "status.preparing"
+msgstr "Preparing..."
+
+msgid "status.adding"
+msgstr "Adding..."
+
+msgid "status.removing"
+msgstr "Removing..."
+
+msgid "status.changing_cover"
+msgstr "Changing the cover..."
+
+msgid "status.cover_changed"
+msgstr "Cover changed"
+
+msgid "status.copying"
+msgstr "Copying to the image..."
+
+#, python-format
+msgid "status.added"
+msgid_plural "status.added"
+msgstr[0] "%(n)d game added"
+msgstr[1] "%(n)d games added"
+
+#, python-format
+msgid "status.removed"
+msgid_plural "status.removed"
+msgstr[0] "%(n)d game removed"
+msgstr[1] "%(n)d games removed"
+
+msgid "status.permission"
+msgstr "Waiting for Windows permission..."
+
+# ---- Settings ----
+
+msgid "settings.language"
+msgstr "Language:"
+
+msgid "settings.language_help"
+msgstr "The change takes effect immediately and is saved for next time."
+
+#, python-format
+msgid "settings.save_error"
+msgstr "The language was changed, but the choice could not be saved: %(error)s"
+
+# ---- Add games ----
+
+msgid "add.choose"
+msgstr "Choose the games"
+
+msgid "add.games_type"
+msgstr "Games"
+
+msgid "add.all_files"
+msgstr "All files"
+
+#, python-format
+msgid "add.confirm"
+msgstr ""
+"%(entries)s\n"
+"\n"
+"Add them?"
+
+msgid "add.failures"
+msgstr "Some games were not added"
+
+msgid "add.ps1_notice"
+msgstr "PlayStation 1 games are large. This may take a few minutes."
+
+msgid "add.note_replace"
+msgstr "(will be converted and replace the .zip in the list)"
+
+msgid "add.note_convert"
+msgstr "(will be converted to PBP)"
+
+msgid "add.note_zip"
+msgstr "(will be zipped)"
+
+msgid "add.which_console"
+msgstr "Which system?"
+
+#, python-format
+msgid "add.unknown_console"
+msgstr ""
+"Could not tell which system these files are for:\n"
+"%(entries)s"
+
+msgid "add.open_first"
+msgstr "Open an image first: click \"Read card\"."
+
+# ---- Remove games ----
+
+msgid "remove.select"
+msgstr "Select one or more games in the list."
+
+#, python-format
+msgid "remove.confirm"
+msgid_plural "remove.confirm"
+msgstr[0] ""
+"Remove %(n)d game from the working image?\n"
+"\n"
+"%(entries)s"
+msgstr[1] ""
+"Remove %(n)d games from the working image?\n"
+"\n"
+"%(entries)s"
+
+msgid "remove.arcade"
+msgstr "Warning: some Arcade games use files from another game and may stop working."
+
+# ---- Choose a thumbnail ----
+
+msgid "cover.select_one"
+msgstr "Select a single game."
+
+msgid "cover.title"
+msgstr "Choose a thumbnail"
+
+#, python-format
+msgid "cover.title_counter"
+msgstr "Choose a thumbnail (%(current)d of %(total)d)"
+
+msgid "cover.search"
+msgstr "Search"
+
+msgid "cover.more"
+msgstr "More options"
+
+msgid "cover.from_computer"
+msgstr "From computer..."
+
+msgid "cover.use"
+msgstr "Use this one"
+
+msgid "cover.none"
+msgstr "No thumbnail"
+
+msgid "cover.skip_all"
+msgstr "Skip all"
+
+msgid "cover.searching"
+msgstr "Searching... The first search for each system takes longer because it downloads the list of images."
+
+#, python-format
+msgid "cover.failed"
+msgstr "The search failed: %(error)s"
+
+msgid "cover.nothing_found"
+msgstr "Nothing found with that name. Try the English name or just part of it."
+
+msgid "cover.loading"
+msgstr "Loading..."
+
+msgid "cover.hint"
+msgstr "Click one, then click \"Use this one\". If it is not the right game, change the name and search again."
+
+msgid "cover.no_internet"
+msgstr "The images could not be downloaded. Check your internet connection and search again."
+
+msgid "cover.choose_image"
+msgstr "Choose the image"
+
+msgid "cover.images_type"
+msgstr "Images"
+
+msgid "cover.error"
+msgstr "Thumbnail"
+
+msgid "cover.type.Named_Titles"
+msgstr "Title"
+
+msgid "cover.type.Named_Snaps"
+msgstr "Gameplay"
+
+msgid "cover.type.Named_Boxarts"
+msgstr "Box"
+
+msgid "cover.type_name"
+msgstr "Type the name of the game."
+
+msgid "cover.library_unreachable"
+msgstr "The thumbnail library could not be reached. Check your internet connection and try again."
+
+msgid "cover.pillow_missing"
+msgstr ""
+"The Pillow library is missing. In the VS Code terminal, run:\n"
+"\n"
+"python -m pip install pillow"
+
+msgid "cover.invalid_image"
+msgstr "This image could not be opened."
+
+# ---- Card ----
+
+msgid "card.title"
+msgstr "Card"
+
+msgid "card.windows_only"
+msgstr "This feature only works on Windows."
+
+msgid "card.not_found"
+msgstr "No card found. Insert the microSD into the reader. If Windows asks to format it, click Cancel."
+
+msgid "card.which"
+msgstr "Which one is the card?"
+
+msgid "card.choose"
+msgstr "Choose the drive letter of the microSD. If Windows asks to format it, click Cancel. Windows will then ask for administrator permission."
+
+#, python-format
+msgid "card.drive"
+msgstr "Drive %(letter)s:"
+
+msgid "card.read_discards"
+msgstr "Some changes have not been written to the card yet. Reading the card now discards them. Continue?"
+
+msgid "card.write_confirm"
+msgstr ""
+"The card will be made identical to the list on the screen.\n"
+"\n"
+"If you have played since the card was last read, your new saves will be lost. In that case, cancel and click \"Read card\" first.\n"
+"\n"
+"Continue?"
+
+#, python-format
+msgid "card.written"
+msgstr ""
+"Done! %(mb)d MB written and verified.\n"
+"Eject the card and test it on the Game Stick."
+
+msgid "card.do_not_remove"
+msgstr "Do not remove the card or turn off the computer."
+
+msgid "card.reading"
+msgstr "Reading the card"
+
+#, python-format
+msgid "card.writing"
+msgstr "Writing to the card (%(mb)d MB changed so far)"
+
+msgid "card.verifying"
+msgstr "Verifying what was written"
+
+msgid "card.checking"
+msgstr "Checking the card..."
+
+msgid "card.slow"
+msgstr "The card is taking a while to respond. Please wait..."
+
+msgid "card.not_gamestick"
+msgstr "This does not look like the Game Stick card. Nothing was changed."
+
+msgid "card.read_stopped"
+msgstr "The card stopped responding while it was being read."
+
+msgid "card.different"
+msgstr "This is not the card the image came from. Nothing was written."
+
+msgid "card.too_small"
+msgstr "The card is smaller than the image. Nothing was written."
+
+msgid "card.unreadable_image"
+msgstr "The image on the PC could not be read."
+
+msgid "card.verification_failed"
+msgstr "Verification failed: the card did not store the data correctly. Try again or use another card."
+
+msgid "card.unknown_size"
+msgstr "The size of the card could not be determined."
+
+msgid "card.in_use_by_windows"
+msgstr "Windows is using the card. Close any windows open on it and try again."
+
+msgid "card.in_use"
+msgstr "The card is being used by another program, or by a write that has not finished yet. Wait a few minutes and try again."
+
+msgid "card.no_permission"
+msgstr "The card cannot be accessed without administrator permission. Nothing was changed."
+
+msgid "card.interrupted"
+msgstr "Access to the card stopped before it finished. Try again."
+
+# ---- Progress window ----
+
+#, python-format
+msgid "progress.amount"
+msgstr "%(done)s of %(total)s"
+
+#, python-format
+msgid "progress.remaining"
+msgstr "time left: %(remaining)s"
+
+msgid "progress.under_a_minute"
+msgstr "less than 1 minute"
+
+#, python-format
+msgid "progress.minutes"
+msgid_plural "progress.minutes"
+msgstr[0] "%(n)d minute"
+msgstr[1] "%(n)d minutes"
+
+# ---- Closing the program ----
+
+msgid "close.title"
+msgstr "Close"
+
+msgid "close.wait"
+msgstr "Wait for the current task to finish before closing."
+
+msgid "close.confirm"
+msgstr "Some changes have not been written to the card yet. They are kept on the PC and you can write them later. Close now?"
+
+#, python-format
+msgid "error.pc_space"
+msgstr "Not enough space on the PC. About %(gb)d GB free is needed in %(folder)s."
+
+# ---- PlayStation 1 games. Shown after the file name and a colon ----
+
+#, python-format
+msgid "ps1.extracting"
+msgstr "Extracting %(game)s"
+
+#, python-format
+msgid "ps1.converting"
+msgstr "Converting %(game)s"
+
+#, python-format
+msgid "ps1.verifying"
+msgstr "Verifying %(game)s"
+
+msgid "ps1.tar_missing"
+msgstr "the Windows tar tool, which opens compressed files, was not found"
+
+#, python-format
+msgid "ps1.unknown_mode"
+msgstr "the disc uses a format that cannot be converted (%(mode)s)"
+
+msgid "ps1.empty_cue"
+msgstr "the .cue is empty or damaged"
+
+#, python-format
+msgid "ps1.file_missing"
+msgstr "the file %(file)s, listed in the .cue, is missing"
+
+msgid "ps1.pregap"
+msgstr "the .cue uses PREGAP in the middle of the file, which cannot be converted"
+
+msgid "ps1.incomplete"
+msgstr "it does not look like a complete PS1 disc"
+
+msgid "ps1.track_order"
+msgstr "the tracks in the .cue are out of order"
+
+msgid "ps1.read_failed"
+msgstr "the whole disc could not be read"
+
+msgid "ps1.too_large"
+msgstr "the disc is too large"
+
+msgid "ps1.damaged"
+msgstr "the converted file is damaged"
+
+msgid "ps1.pc_space"
+msgstr "3 GB free on the PC is needed to convert it"
+
+msgid "ps1.extract_failed"
+msgstr "the file could not be extracted. It may be damaged or password-protected"
+
+msgid "ps1.multiple_discs"
+msgstr "it contains more than one disc. Extract it and add them one at a time"
+
+msgid "ps1.no_disc"
+msgstr "no PS1 disc was found inside the file"
+
+# ---- WSL and card image ----
+
+msgid "wsl.missing"
+msgstr "WSL was not found on this computer."
+
+#, python-format
+msgid "wsl.ubuntu_missing"
+msgstr "Ubuntu was not found in WSL. Found: %(entries)s"
+
+msgid "wsl.nothing"
+msgstr "nothing"
+
+msgid "wsl.closed"
+msgstr "WSL closed unexpectedly."
+
+msgid "wsl.already_open"
+msgstr "GameStick Manager is already open."
+
+#, python-format
+msgid "wsl.path"
+msgstr "WSL cannot see this path: %(path)s. Copy the file to C: and try again"
+
+#, python-format
+msgid "wsl.isolate"
+msgstr "The image could not be isolated in Ubuntu: %(error)s"
+
+#, python-format
+msgid "wsl.release_check"
+msgstr "Could not check whether the image is free: %(error)s"
+
+msgid "wsl.image_held"
+msgstr "Ubuntu is still holding the image. Close this program, run \"wsl --shutdown\" in PowerShell (this closes your Ubuntu terminals) and open it again."
+
+#, python-format
+msgid "wsl.close_image"
+msgstr "The image could not be closed. %(error)s"
+
+#, python-format
+msgid "wsl.mount"
+msgstr "The image could not be mounted: %(error)s"
+
+msgid "wsl.not_gamestick"
+msgstr "This does not look like an image from a CubeGM Game Stick."
+
+#, python-format
+msgid "wsl.console"
+msgstr "unknown system: %(console)s"
+
+msgid "wsl.damaged_zip"
+msgstr "the zip file is damaged"
+
+#, python-format
+msgid "wsl.adding"
+msgstr "Adding %(game)s"
+
+#, python-format
+msgid "wsl.removing"
+msgstr "Removing %(game)s"
+
+#, python-format
+msgid "wsl.already_listed"
+msgstr "it is already in the %(console)s list"
+
+#, python-format
+msgid "wsl.file_missing"
+msgstr "the file %(file)s, listed in the .cue, is missing"
+
+#, python-format
+msgid "wsl.already_on_card"
+msgstr "there is already a file named %(file)s on the card"
+
+msgid "wsl.no_space"
+msgstr "there is not enough free space on the card"
+
+#, python-format
+msgid "wsl.not_listed"
+msgstr "%(file)s was not found in the list"
+
+msgid "wsl.invalid_name"
+msgstr "invalid file name"
